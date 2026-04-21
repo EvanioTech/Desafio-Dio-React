@@ -1,7 +1,9 @@
+import { Text } from "@chakra-ui/react"
+
 export const Footer  = () => {
   return(
-    <div>
-      Footer
-    </div>
+   <Text color={"white"} >
+    Todos os direitos reservados
+   </Text>
   )
 }
